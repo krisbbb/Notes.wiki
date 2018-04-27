@@ -5,3 +5,6 @@ This repository will contain random notes and research, perhaps supplanting thin
 * Sharing with Wifers:
   * [[ToShare]]
   * [[HaveShared]]
+
+* Things I want to learn how to do
+  * [[LearnTech]]
