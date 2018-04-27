@@ -2,3 +2,4 @@ Things I want to share with Wifers:
 
 * 4-27-2018
   * https://www.reddit.com/r/science/comments/8fay3p/scientists_report_that_six_people_with_severe/
+  * http://www.slate.com/articles/health_and_science/science/2017/11/why_conservatives_are_more_susceptible_to_believing_in_lies.html
