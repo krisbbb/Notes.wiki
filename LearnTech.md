@@ -7,4 +7,5 @@ Some tech things I want to learn how to do
   * Setup a facebook alternative social media server
     * Bonus points for creating a facebook alternative that other non-tech people can federate off of at home
       * Bonus Bonus points for creating a facebook alternative that can split add revenue with users
+  * Learn TypeScript and otherwise how to make good web pages
 
