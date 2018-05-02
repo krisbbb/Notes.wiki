@@ -4,6 +4,7 @@ Some tech things I want to learn how to do
   * Learn about [Traefik](https://github.com/containous/traefik) reverse proxy
   * Set up my own [Gitea](https://github.com/go-gitea/gitea) instance - on a container?
   * Learn about Alpine Linux as a base OS for containers
+  * Learn about [12 factor app methodology](https://en.wikipedia.org/wiki/Twelve-Factor_App_methodology)
 * 4-27-2018
   * Write a Jekyll blog on github
   * Make internal DNS links to internal services/redirects at home
