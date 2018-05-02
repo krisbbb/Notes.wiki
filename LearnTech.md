@@ -5,6 +5,7 @@ Some tech things I want to learn how to do
   * Set up my own [Gitea](https://github.com/go-gitea/gitea) instance - on a container?
   * Learn about Alpine Linux as a base OS for containers
   * Learn about [12 factor app methodology](https://en.wikipedia.org/wiki/Twelve-Factor_App_methodology)
+  * Revisit [Bob Nystrom](http://journal.stuffwithstuff.com/) and Game Programming Patterns
 * 4-27-2018
   * Write a Jekyll blog on github
   * Make internal DNS links to internal services/redirects at home
