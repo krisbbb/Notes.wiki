@@ -1,5 +1,10 @@
 Some tech things I want to learn how to do
 
+* 8-6-2018
+  * Set up home surveillance - maybe ZoneMinder
+  * Learn how to use Kubernetes to run groups of containers as systems
+  * Use Puppet to set up my home system/laptop/etc
+  * Infrastructure as code with CI/testing
 * 5-2-2018
   * Learn about [Traefik](https://github.com/containous/traefik) reverse proxy
   * Set up my own [Gitea](https://github.com/go-gitea/gitea) instance - on a container?
