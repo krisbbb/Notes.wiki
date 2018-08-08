@@ -1,5 +1,7 @@
 Some tech things I want to learn how to do
 
+* 8-8-2018
+  * Learn how to simulate home network with containers
 * 8-6-2018
   * Set up home surveillance - maybe ZoneMinder
   * Learn how to use Kubernetes to run groups of containers as systems
