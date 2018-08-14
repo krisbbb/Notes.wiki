@@ -1,13 +1,13 @@
-Whiterun	map	Hall of the Dead (Whiterun). Inside the Catacombs; go down the left stairs and it will be to your left, next to a skeleton.	Andurs' Arkay Amulet
+x Whiterun	map	Hall of the Dead (Whiterun). Inside the Catacombs; go down the left stairs and it will be to your left, next to a skeleton.	Andurs' Arkay Amulet
 Pilgrimage (doesn't send you into the catacombs)	0007f956
 
-Whiterun†	map	Dragonsreach, the Jarl's bedroom, on the right-hand end table.	Imitation Amnesty	0007f95d
+x Whiterun†	map	Dragonsreach, the Jarl's bedroom, on the right-hand end table.	Imitation Amnesty	0007f95d
 
-Whiterun†	map	Jorrvaskr's living quarters, on the bookshelf in Kodlak's room.		0007f923
+x Whiterun†	map	Jorrvaskr's living quarters, on the bookshelf in Kodlak's room.		0007f923
 
-Solitude†	map	Blue Palace, Jarl's bedroom, right side of the bed on top of the wardrobe.		0007f926
+x Solitude†	map	Blue Palace, Jarl's bedroom, right side of the bed on top of the wardrobe.		0007f926x
 
-Solitude	map/
+o Solitude	map/
 map	Proudspire Manor. You must first purchase the house for a hefty sum of 25,000 coins. The stone is found on the top floor in the master bedroom, on top of the wardrobe behind the door. (It's there with or without the bedroom upgrade.)		0007fb3a
 
 Riften†	map	Mistveil Keep, Jarl's bedroom. Go up the stairs and through the locked center door. It will be on the end table left of the bed.		0007fb55
