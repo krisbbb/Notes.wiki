@@ -8,3 +8,7 @@ This repository will contain random notes and research, perhaps supplanting thin
 
 * Things I want to learn how to do
   * [[LearnTech]]
+
+* Fun: random fun things
+  * [[Runescape]]
+  * [[Skyrim]]
