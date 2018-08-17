@@ -20,7 +20,7 @@ map	Proudspire Manor. You must first purchase the house for a hefty sum of 25,00
 
 6 Markarth†	map	Understone Keep's Dwemer Museum, on a table in the first room to the left. Note: Do not go into the museum after completing the quest Hard Answers until you have finished the quest Darkness Returns. See the Hard Answers quest page for details.	Hard Answers	0007f909
 
-College of Winterhold†	map	Arch-Mage's Quarters. Access may be gained at the end of the quest Under Saarthal.	Under Saarthal	0007f908
+11 College of Winterhold†	map	Arch-Mage's Quarters. Access may be gained at the end of the quest Under Saarthal.	Under Saarthal	0007f908
 
 Dead Crone Rock	map	On the stone altar opposite the Word Wall.	Pieces of the Past	0007fb4f
 
